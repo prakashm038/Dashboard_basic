@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    background: #111827;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    letter-spacing: 1px;
+}
+
+.js-plotly-plot {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+div {
+    transition: all 0.25s ease;
+}
+
+div:hover {
+    transition: all 0.25s ease;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4B5563;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #6B7280;
+}
